@@ -14,6 +14,12 @@ app.use("/api/test", testRoutes);
 app.use(cors());
 app.use(express.json());
 app.use("/api/tasks", taskRoutes);
+app.use(
+  cors({
+    origin: "https://your-frontend.vercel.app",
+    credentials: true,
+  })
+);
 
 app.use("/api/auth", authRoutes);
 

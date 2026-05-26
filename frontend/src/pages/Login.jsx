@@ -20,11 +20,11 @@ function Login() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    try {
-      const res = await API.post(
-        "/auth/login",
-        formData
-      );
+  try {
+    const res = await API.post(
+      "/auth/login",
+      formData
+    );
 
       localStorage.setItem("token", res.data.token);
 
